@@ -1,0 +1,149 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nano-Clean Sat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>NANO-CLEAN SAT</h1>
+  <p>Smart Robotic Space Debris Cleanup System</p>
+</header>
+
+<section class="card">
+  <h2>About the Project</h2>
+  <p>
+    Nano-Clean Sat is a futuristic robotic satellite that captures space debris,
+    applies nano-solvent treatment, coats debris using biodegradable nano-materials,
+    and safely disposes it through controlled atmospheric re-entry.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Mission Workflow</h2>
+  <ol>
+    <li>Detect debris</li>
+    <li>Capture using magnetic robotic arm</li>
+    <li>Apply nano-solvent</li>
+    <li>Add biodegradable nano-coating</li>
+    <li>Redirect toward Point Nemo</li>
+    <li>Safe atmospheric burn-up</li>
+  </ol>
+</section>
+
+<section class="card">
+  <h2>Real-Life Cost Estimate</h2>
+  <div class="cost-box">
+    <h3>₹1,370 Crore</h3>
+    <p>Estimated implementation cost for real-world deployment.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Debris Cleanup Counter</h2>
+  <div class="counter" id="counter">0</div>
+  <button onclick="increaseCounter()">Collect Debris</button>
+</section>
+
+<section class="card">
+  <h2>Environmental Impact</h2>
+  <p>
+    The biodegradable nano-coating reduces harmful residue and protects marine ecosystems.
+  </p>
+</section>
+
+<footer>
+  <p>Created for Science Fair | Robotics + Nanotechnology + Space Science</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+body {
+  background: linear-gradient(to right, #001d3d, #003566);
+  color: white;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: #00b4ff;
+  font-size: 42px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+.card {
+  background-color: #001d3d;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,180,255,0.3);
+}
+
+.card h2 {
+  color: #00b4ff;
+}
+
+.card ol {
+  text-align: left;
+  display: inline-block;
+}
+
+.cost-box {
+  text-align: center;
+  background-color: #003566;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.cost-box h3 {
+  font-size: 40px;
+  color: #90e0ef;
+  margin: 10px 0;
+}
+
+button {
+  background-color: #00b4ff;
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #0096c7;
+}
+
+.counter {
+  font-size: 50px;
+  margin: 20px 0;
+  color: #90e0ef;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #00111f;
+  margin-top: 40px;
+}
+let debrisCount = 0;
+
+function increaseCounter() {
+  debrisCount++;
+  document.getElementById("counter").innerText = debrisCount;
+
+  if (debrisCount === 10) {
+    alert("Mission Success! 10 debris objects collected.");
+  }
+}
