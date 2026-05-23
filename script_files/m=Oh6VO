@@ -1,0 +1,7 @@
+"use strict";loaded_g_0(function(_){var window=this;
+_.h("Oh6VO");
+var Jbd=function(a,b){a.ba.push(b);return()=>{var c=a.ba.indexOf(b);c>=0&&a.ba.splice(c,1)}};var Kbd=!_.ggb&&_.jgb||_.rI?32:100,Lbd=[["ha",class extends _.q{constructor(a){super(a)}}]],Mbd=class extends _.S{constructor(a){super(a.fa);this.response=a}aa(){var a,b=(a=this.j().ha)==null?void 0:_.qo(a,1),[c,d]=this.ea("Ht0gF",_.J(!1,void 0,"JPCRXd"));this.ea("aqnFse",_.M(()=>_.O(!b&&"ofHStc",b&&"VdX6Ue",_.nL&&!b&&"Dn7Fzd",c()?"qmNpEc":"OIPUDf"),void 0,"I7iHZb"));var e=_.Lf(_.BZ),[,f]=this.ea("SX9D7d",_.J("",void 0,"nUxcde"));this.ja("FJEdde",function(){d(!0)});var g=k=>{_.AZ&&f(`top: ${k>0?Kbd+
+-8+k:Kbd}px;`)};this.onInit(function(){var k=Jbd(e,n=>{g(n)});g(e.da);_.jw(k)});this.da()}j(){return super.j()}ba(){return Lbd}};Mbd.prototype.$wa$p2ggSe=function(){return this.ba};Mbd.prototype.$wa$QyQmSc=function(){return this.j};Mbd.prototype.$wa$kXCA5e=function(){return this.aa};_.P(_.l("Oh6VO",[_.Y]),Mbd);
+_.r();
+});
+// Google Inc.
